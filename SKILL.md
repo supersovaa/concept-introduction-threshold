@@ -7,6 +7,13 @@ description: Use when adding abstractions, refactoring code, or reviewing an imp
 
 When the affected path introduces, uses, or retains a named concept, evaluate it for established meaning or material simplification. This includes wrappers, shared enums and structs, contexts, policies, constraints, traits, and intermediate models.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 実装 | コードの抽象化やリファクタリングを行う |
+| レビュー | コードの変更をレビューする |
+
 ## Core rule
 
 Every named concept in the affected implementation must either directly represent an established meaning or materially simplify the implementation.
